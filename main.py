@@ -25,10 +25,12 @@ def main():
         raise SystemExit("entry text is empty")
     if len(text) > 1000:
         raise SystemExit("entry text too long: %d chars" % len(text))
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
-    print("wrote /output/entry.txt (%d chars)" % len(text))
+    print("wrote %s (%d chars)" % (path, len(text)))
 
 
 if __name__ == "__main__":
