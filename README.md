@@ -1,7 +1,8 @@
 # Seven-Day Desk-Break Plan
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/)
+[![make.fun · u-kiencx-seven-day-desk-break-plan-ca8b5309](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![rank](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/Bradestudio/u-kiencx-seven-day-desk-break-plan-ca8b5309/rank.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![reward](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/Bradestudio/u-kiencx-seven-day-desk-break-plan-ca8b5309/reward.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A make.fun bounty entry: a gentle seven-day desk-break plan for an ordinary
